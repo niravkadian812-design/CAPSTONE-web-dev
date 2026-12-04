@@ -56,9 +56,9 @@ The layout adapts to different screen sizes using media queries:
 ## 🚀 How to Run
 
 1. Clone the repository:
-   ```
-   git clone <your-repository-link>
-   ```
+
+🔗 **Live Demo:** [View Website](https://niravkadian.github.io/<CAPSTONE-web-dev>/)
+  
 2. Open the project folder.
 3. Double-click `index.html` to open it in any web browser.
 
