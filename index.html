@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FASHIONISTA | Online Shopping</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">FASHIONISTA</a>
+
+            <input type="search" placeholder="Search for products...">
+
+            <div class="nav-icons">
+                <a href="#products">🛒</a>
+                <a href="#newsletter">👤</a>
+                <a href="#newsletter" class="login">Login</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <!-- Hero Banner -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Summer Sale is Here!</h1>
+                <p>Up to 50% off on selected styles.</p>
+                <p>Refresh your wardrobe with the latest trends.</p>
+                <a href="#products" class="shop-btn">Shop Now</a>
+            </div>
+        </section>
+
+        <!-- Flash Sale -->
+        <section class="flash-sale">
+            🔥 Flash Sale: Extra 20% OFF! Limited Time Offer
+        </section>
+
+        <!-- Categories and Products -->
+        <section class="shopping-section" id="products">
+
+            <!-- Sidebar -->
+            <aside class="filters">
+                <h2>Filters</h2>
+
+                <h3>Category</h3>
+                <label><input type="checkbox"> Men</label>
+                <label><input type="checkbox"> Women</label>
+                <label><input type="checkbox"> Accessories</label>
+
+                <hr>
+
+                <h3>Price</h3>
+                <label><input type="checkbox"> Under ₹500</label>
+                <label><input type="checkbox"> ₹500 - ₹1000</label>
+                <label><input type="checkbox"> ₹1000+</label>
+
+                <hr>
+
+                <h3>Color</h3>
+                <label><input type="checkbox"> Black</label>
+                <label><input type="checkbox"> White</label>
+                <label><input type="checkbox"> Blue</label>
+
+                <hr>
+
+                <h3>Rating</h3>
+                <label><input type="checkbox"> ⭐⭐⭐⭐ & above</label>
+            </aside>
+
+            <!-- Main Products -->
+            <div class="products-area">
+
+                <h2 class="section-title">Shop By Category</h2>
+
+                <div class="categories">
+                    <a href="#men">👕 <span>Men</span></a>
+                    <a href="#women">👗 <span>Women</span></a>
+                    <a href="#accessories">👜 <span>Accessories</span></a>
+                </div>
+
+                <h2 class="section-title">Trending Products</h2>
+
+                <div class="product-grid">
+
+                    <article class="product-card" id="men">
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500" alt="White casual T-shirt">
+                        <span class="badge">NEW</span>
+                        <h3>Classic White T-Shirt</h3>
+                        <p>⭐⭐⭐⭐⭐ (4.8)</p>
+                        <p class="price">₹499 <del>₹799</del></p>
+                        <button>Add to Cart</button>
+                    </article>
+
+                    <article class="product-card" id="women">
+                        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=500" alt="Women's fashion dress">
+                        <h3>Women's Fashion Dress</h3>
+                        <p>⭐⭐⭐⭐ (4.5)</p>
+                        <p class="price">₹999 <del>₹1499</del></p>
+                        <button>Add to Cart</button>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Red sports shoes">
+                        <h3>Sports Sneakers</h3>
+                        <p>⭐⭐⭐⭐⭐ (4.9)</p>
+                        <p class="price">₹1499 <del>₹1999</del></p>
+                        <button>Add to Cart</button>
+                    </article>
+
+                    <article class="product-card" id="accessories">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" alt="Stylish wrist watch">
+                        <h3>Classic Wrist Watch</h3>
+                        <p>⭐⭐⭐⭐ (4.6)</p>
+                        <p class="price">₹799 <del>₹1199</del></p>
+                        <button>Add to Cart</button>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500" alt="Fashion handbag">
+                        <h3>Premium Handbag</h3>
+                        <p>⭐⭐⭐⭐⭐ (4.7)</p>
+                        <p class="price">₹1299 <del>₹1799</del></p>
+                        <button>Add to Cart</button>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500" alt="Women's shoulder bag">
+                        <h3>Stylish Shoulder Bag</h3>
+                        <p>⭐⭐⭐⭐ (4.4)</p>
+                        <p class="price">₹899 <del>₹1299</del></p>
+                        <button>Add to Cart</button>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Detail -->
+        <section class="product-detail">
+            <div class="detail-image">
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=700" alt="Classic white T-shirt">
+            </div>
+
+            <div class="detail-info">
+                <h2>Classic White T-Shirt</h2>
+                <p>⭐⭐⭐⭐⭐ (4.8/5)</p>
+                <h2 class="price">₹499</h2>
+                <p>A comfortable and stylish T-shirt for everyday wear. Perfect for casual outings.</p>
+
+                <h3>Select Size</h3>
+                <div class="sizes">
+                    <button>S</button>
+                    <button>M</button>
+                    <button>L</button>
+                    <button>XL</button>
+                </div>
+
+                <button class="detail-cart">Add to Cart 🛒</button>
+            </div>
+        </section>
+
+        <!-- Customer Reviews -->
+        <section class="reviews">
+            <h2>What Our Customers Say</h2>
+
+            <div class="review-grid">
+                <article class="review-card">
+                    <h3>Emily R.</h3>
+                    <p>⭐⭐⭐⭐⭐</p>
+                    <p>"Amazing quality and fast shipping! My new favourite store."</p>
+                </article>
+
+                <article class="review-card">
+                    <h3>James K.</h3>
+                    <p>⭐⭐⭐⭐⭐</p>
+                    <p>"Great selection and affordable prices. Highly recommended!"</p>
+                </article>
+
+                <article class="review-card">
+                    <h3>Sophia L.</h3>
+                    <p>⭐⭐⭐⭐⭐</p>
+                    <p>"Excellent customer service and beautiful products."</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter" id="newsletter">
+            <h2>Stay in the Loop!</h2>
+            <p>Sign up for exclusive offers and new arrivals.</p>
+
+            <form>
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div>
+            <h3>Account</h3>
+            <a href="#newsletter">Login</a>
+            <a href="#newsletter">Register</a>
+            <a href="#products">Order History</a>
+        </div>
+
+        <div>
+            <h3>Help</h3>
+            <a href="#newsletter">Contact Us</a>
+            <a href="#products">Shipping</a>
+            <a href="#products">Returns</a>
+        </div>
+
+        <div>
+            <h3>Policies</h3>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookie Policy</a>
+        </div>
+
+        <div>
+            <h3>Follow Us</h3>
+            <p>Instagram | Facebook | Twitter</p>
+        </div>
+
+        <p class="copyright">© 2026 FASHIONISTA. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
